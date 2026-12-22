@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GK Dhivakar | Portfolio</title>
+
+<style>
+:root {
+    --bg: #07111f;
+    --card: #102137;
+    --text: #edf5ff;
+    --accent: #54d6d0;
+    --muted: #a9b8cb;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+header {
+    background: #0b192a;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid #233750;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--accent);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+.hero {
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 80px 0;
+}
+
+.hero-content {
+    flex: 1;
+    min-width: 280px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: var(--accent);
+}
+
+.hero p {
+    color: var(--muted);
+    font-size: 18px;
+}
+
+.hero-box {
+    background: linear-gradient(135deg, #17304a, #102137);
+    padding: 40px;
+    border-radius: 20px;
+    flex: 0 1 300px;
+    border: 1px solid #31516e;
+}
+
+.hero-box h2 {
+    color: var(--accent);
+    margin-bottom: 10px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #07111f;
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+section {
+    padding: 65px 0;
+    border-top: 1px solid #233750;
+}
+
+h2.section-title {
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: var(--accent);
+}
+
+.card {
+    background: var(--card);
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #233750;
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: var(--muted);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.skill {
+    background: var(--card);
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #233750;
+}
+
+.event {
+    background: var(--card);
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid #233750;
+    margin-bottom: 12px;
+}
+
+.event p {
+    color: var(--muted);
+}
+
+.certificate {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #233750;
+}
+
+.certificate h3 {
+    color: var(--accent);
+    font-size: 17px;
+}
+
+.certificate p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #0b192a;
+    color: var(--muted);
+}
+
+.contact a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+@media(max-width: 700px) {
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+    <div class="logo">GK DHIVAKAR</div>
+
+    <div>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#events">Events</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+</div>
+</header>
+
+<!-- HOME -->
+
+<main class="container">
+
+<div class="hero" id="home">
+
+<div class="hero-content">
+    <p>ECE STUDENT | BUILDER | LEARNER</p>
+
+    <h1>Hello, I'm <span>GK Dhivakar</span></h1>
+
+    <p>
+    First-Year Electronics and Communication Engineering
+    student at KPR Institute of Engineering and Technology.
+    Passionate about Electronics, Embedded Systems,
+    Robotics, AI and Emerging Technologies.
+    </p>
+
+    <a href="#projects" class="btn">Explore My Projects</a>
+</div>
+
+<div class="hero-box">
+    <h2>Learning by Building</h2>
+    <p>
+    Developing technical knowledge through projects,
+    hackathons, workshops and continuous learning.
+    </p>
+    <br>
+    <p>ECE | 2026 - 2030</p>
+    <p>KPRIET, Coimbatore</p>
+</div>
+
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="card">
+<p>
+I am GK Dhivakar, a first-year Electronics and Communication
+Engineering student at KPR Institute of Engineering and Technology.
+
+I am interested in electronics, embedded systems, robotics,
+programming and emerging technologies.
+
+I enjoy participating in technical events, hackathons,
+workshops and hands-on projects.
+
+My goal is to improve my technical skills and develop
+innovative solutions to real-world problems.
+</p>
+</div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+<h2 class="section-title">Education</h2>
+
+<div class="card">
+<h3>KPR Institute of Engineering and Technology</h3>
+<p>B.E. Electronics and Communication Engineering (ECE)</p>
+<p>2026 - 2030 (Expected)</p>
+<p>Coimbatore, Tamil Nadu</p>
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="skills">
+
+<div class="skill">Python</div>
+<div class="skill">C / C++</div>
+<div class="skill">Arduino</div>
+<div class="skill">ESP32</div>
+<div class="skill">Microcontrollers</div>
+<div class="skill">Sensors</div>
+<div class="skill">Digital Electronics</div>
+<div class="skill">Circuit Design</div>
+<div class="skill">PCB Design</div>
+<div class="skill">MATLAB</div>
+<div class="skill">Git / GitHub</div>
+<div class="skill">Linux</div>
+<div class="skill">Robotics</div>
+<div class="skill">IoT</div>
+<div class="skill">AI / ML</div>
+<div class="skill">Computer Vision</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2 class="section-title">My Projects</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>1. LPG Gas Leak Detection System</h3>
+<p>
+Arduino Uno and MQ-2 sensor based project concept
+to detect combustible gas and provide alerts using
+a buzzer, ventilation fan and servo-controlled
+simulated shut-off.
+</p>
+</div>
+
+<div class="card">
+<h3>2. Human-Following Robot Car</h3>
+<p>
+Arduino Uno based robot using ultrasonic and IR sensors
+to detect and follow a person.
+</p>
+</div>
+
+<div class="card">
+<h3>3. Rain Detector Module</h3>
+<p>
+Electronics project developed using a rain sensor
+to detect rainfall and provide an indication.
+Presented at the KPR Project Expo.
+</p>
+</div>
+
+<div class="card">
+<h3>4. Solar Panel Dust Detector</h3>
+<p>
+Concept and prototype exploration for detecting
+dust accumulation on solar panels.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- HACKATHONS -->
+
+<section id="events">
+
+<h2 class="section-title">Hackathons & Technical Events</h2>
+
+<div class="event">
+<h3>FUSION 2026 - 24-Hour Hardware Hackathon</h3>
+<p>KPR Institute of Engineering and Technology</p>
+<p>Theme 6: Safety, Security and Disaster Management</p>
+<p>4 - 5 December 2026</p>
+</div>
+
+<div class="event">
+<h3>Compute 50 - Golden Jubilee National-Level Hackathon</h3>
+<p>PSG College of Technology</p>
+<p>Online Round I | 22 - 25 November 2026</p>
+</div>
+
+<div class="event">
+<h3>Smart India Hackathon 2026</h3>
+<p>Internal Hackathon - KPRIET</p>
+<p>Project: Smart Automation</p>
+</div>
+
+<div class="event">
+<h3>SRiSHTi 2K26</h3>
+<p>National-Level Technical Symposium</p>
+<p>PSG College of Technology | 10 - 11 October 2026</p>
+</div>
+
+<div class="event">
+<h3>The Side Switch</h3>
+<p>Youth Parliament, KPRIET | 26 September 2026</p>
+</div>
+
+<div class="event">
+<h3>Rural Outreach and Community Empowerment</h3>
+<p>NSS Cell, KPRIET</p>
+</div>
+
+</section>
+
+<!-- CERTIFICATES -->
+
+<section id="certificates">
+
+<h2 class="section-title">Certificates & Workshops</h2>
+
+<div class="grid">
+
+<div class="certificate">
+<h3>Google - Gemini Certified Student</h3>
+<p>Google for Education | November 2026</p>
+</div>
+
+<div class="certificate">
+<h3>MATLAB Onramp</h3>
+<p>MathWorks | 100% Course Completion</p>
+</div>
+
+<div class="certificate">
+<h3>Python Basics</h3>
+<p>Unstop | Course Completion</p>
+</div>
+
+<div class="certificate">
+<h3>Generative AI Literacy</h3>
+<p>Simplilearn SkillUp | November 2026</p>
+</div>
+
+<div class="certificate">
+<h3>AI|E Workshop</h3>
+<p>EC-Council | 28 November 2026</p>
+</div>
+
+<div class="certificate">
+<h3>Anatomy of an AI Agent Hijack</h3>
+<p>EC-Council Webinar | 18 November 2026</p>
+</div>
+
+<div class="certificate">
+<h3>SPARC GIANT Workshop</h3>
+<p>IIT Palakkad | 1 December 2026</p>
+<p>Additive Manufacturing for Healthcare, Aerospace and Environment</p>
+</div>
+
+<div class="certificate">
+<h3>Compute 50 Participation</h3>
+<p>PSG College of Technology | November 2026</p>
+</div>
+
+<div class="certificate">
+<h3>FUSION 2026 Participation</h3>
+<p>KPRIET | December 2026</p>
+</div>
+
+<div class="certificate">
+<h3>Smart India Hackathon 2026</h3>
+<p>KPRIET | Participation Certificate</p>
+</div>
+
+<div class="certificate">
+<h3>Project Expo Participation</h3>
+<p>KPRIET | Rain Detector Module</p>
+</div>
+
+<div class="certificate">
+<h3>Hands-Only CPR</h3>
+<p>American Heart Association | November 2026</p>
+</div>
+
+<div class="certificate">
+<h3>SRiSHTi 2K26</h3>
+<p>PSG College of Technology | October 2026</p>
+</div>
+
+<div class="certificate">
+<h3>NSS Participation</h3>
+<p>Rural Outreach and Community Empowerment</p>
+</div>
+
+<div class="certificate">
+<h3>The Side Switch</h3>
+<p>Youth Parliament, KPRIET | September 2026</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- INTERESTS -->
+
+<section id="interests">
+
+<h2 class="section-title">My Interests</h2>
+
+<div class="skills">
+<div class="skill">Electronics</div>
+<div class="skill">Robotics</div>
+<div class="skill">Artificial Intelligence</div>
+<div class="skill">Embedded Systems</div>
+<div class="skill">Space Technology</div>
+<div class="skill">Electric Vehicles</div>
+<div class="skill">Cricket</div>
+<div class="skill">Exploring New Places</div>
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="section-title">Contact Me</h2>
+
+<div class="card contact">
+
+<h3>GK Dhivakar</h3>
+
+<p>Electronics and Communication Engineering</p>
+
+<p>KPR Institute of Engineering and Technology</p>
+
+<br>
+
+<p>
+Email:
+<a href="mailto:gkdhivakar7@gmail.com">
+gkdhivakar7@gmail.com
+</a>
+</p>
+
+<p>
+LinkedIn:
+<a href="https://www.linkedin.com/in/gk-dhivakar-6b821b401"
+target="_blank">
+Visit My LinkedIn
+</a>
+</p>
+
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>© 2026 GK Dhivakar | Personal Portfolio</p>
+
+<p>Designed with HTML and CSS</p>
+
+</footer>
+
+</body>
+</html>
